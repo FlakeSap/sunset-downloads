@@ -6,10 +6,14 @@ page holds the downloads.
 ## Sunset for Windows
 
 **[Download Sunset-Setup.exe](https://github.com/FlakeSap/sunset-downloads/releases/latest/download/Sunset-Setup.exe)**
-(version 1.0.2, about 107 MB, Windows 10 and 11, 64-bit)
+(version 1.1.0, about 107 MB, Windows 10 and 11, 64-bit)
 
 - The installer lets you choose where Sunset is installed.
 - The app is Sunset in its own window. It opens the live site, so you always get the newest Sunset.
+- **Ask Sunset about your screen** (new in 1.1.0): press **Alt+Space** anywhere, or click the round Sunset button at the
+  edge of your screen. A small Sunset bar pops up with a picture of your screen, ready for your question. The picture is
+  sent only if you send a question, and it is never saved. Sunset now stays in the tray (by the clock) when you close its
+  window, so the shortcut keeps working; right-click its icon there to quit.
 - **It updates itself.** From version 1.0.2 the app checks for a newer version in the background and installs it when
   you close it, so the next time you open it, it is the new version and you never need to download it again. If you
   have an older version (1.0.0 or 1.0.1), install this one over it once by hand; your sign-in is kept.
@@ -21,10 +25,10 @@ page holds the downloads.
 
 ### Check your download (optional)
 
-The SHA-256 of `Sunset-Setup.exe` (version 1.0.2) is:
+The SHA-256 of `Sunset-Setup.exe` (version 1.1.0) is:
 
 ```
-409C6AB6970CCA5C24771CEE2C1F5DD360182F52B61D214A236FED4238611928
+AD435C9C82D902285DCEC9FB61309A2D5CC081EF240C1C4758115620447252B3
 ```
 
 In PowerShell: `Get-FileHash .\Sunset-Setup.exe -Algorithm SHA256`
